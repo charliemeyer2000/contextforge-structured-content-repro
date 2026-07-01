@@ -1,0 +1,5 @@
+.venv/
+mcp.db*
+*.log
+__pycache__/
+*.pyc
